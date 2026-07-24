@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vercel --version)",
+      "Bash(pkill -f \"http.server 8009\")",
+      "Bash(perl -pi -e 's/<title>Locksmith Services \\\\| Residential, Commercial, Auto, Safe &amp; Smart Locks — Cargopin<\\\\/title>/<title>Locksmith Services in Manhattan, IL | Cargopin Locksmith<\\\\/title>/' services.html)",
+      "Bash(perl -pi -e 's/Full list of Cargopin Locksmith services:/Full list of Cargopin Locksmith services in Manhattan, IL and Will County:/' services.html)",
+      "Bash(perl -pi -e 's/<title>About Us \\\\| Cargopin Locksmith &amp; Smart Security<\\\\/title>/<title>About Us | Cargopin Locksmith — Manhattan, IL<\\\\/title>/' about.html)",
+      "Bash(perl -pi -e 's/Cargopin Locksmith is a licensed, insured mobile locksmith serving homes/Cargopin Locksmith is a locally owned, licensed mobile locksmith in Manhattan, IL, serving homes/' about.html)",
+      "Bash(perl -pi -e 's/<title>Contact &amp; Quotes \\\\| Cargopin Locksmith<\\\\/title>/<title>Contact &amp; Quotes | Cargopin Locksmith, Manhattan IL<\\\\/title>/' contact.html)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8009/index.html)",
+      "Bash(perl -pi -e 's/images\\\\/van-hero\\\\.jpg/images\\\\/van.jpg/g; s/Name it exactly `van-hero\\\\.jpg`, or if you use a different name\\\\/format,/Replace it with your own photo \\(keep the name `van.jpg`\\), or if you use a different name\\\\/format,/' README.md)"
+    ]
+  }
+}
